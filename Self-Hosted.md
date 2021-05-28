@@ -29,7 +29,7 @@ When creating the rule for allhands, you'll need to _**open port 8081 (UDP & TCP
 ### Run the server
 
 1. Open a new CLI window, and cd into the /allhands directory
-2. Run the server: ```node server.js"
+2. Run the server: ```npm run server"
 3. Now the server will be waiting for connections from other allhands clients. To test it yourself, open yet another CLI window, cd into /allhands, and run ```npm test```. Watch both CLI windows, you should see the test window sending data, while the server window reporting it has received this data.
 4. Get your public IP address for this computer at [https://www.whatsmyip.org/](https://www.whatsmyip.org/). Your collaborators will need this address in order to connect to you. 
 
@@ -39,11 +39,11 @@ When creating the rule for allhands, you'll need to _**open port 8081 (UDP & TCP
 
 2a. If you are the one running the server, then you can start an allhands client by running 
 
-```npm start --name enterYourNameWithNoSpaces --host localhost```
+```npm run allhands --name enterYourNameWithNoSpaces --host localhost```
 
 2b. If you are not running the server, get the server IP address from whomever in your group is running the server, then start the allhands client by running 
 
-```npm start --name enterYourNameWithNoSpaces --host enterTheIPAddressHereWithNoSpaces```
+```npm run allhands --name enterYourNameWithNoSpaces --host enterTheIPAddressHereWithNoSpaces```
 
 
 ## Usage
