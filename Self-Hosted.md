@@ -39,11 +39,11 @@ When creating the rule for allhands, you'll need to _**open port 8081 (UDP & TCP
 
 2a. If you are the one running the server, then you can start an allhands client by running 
 
-```npm run allhands --name enterYourNameWithNoSpaces --host localhost```
+```npm run allhands```
 
 2b. If you are not running the server, get the server IP address from whomever in your group is running the server, then start the allhands client by running 
 
-```npm run allhands --name enterYourNameWithNoSpaces --host enterTheIPAddressHereWithNoSpaces```
+```npm run allhands```
 
 
 ## Usage
