@@ -1,5 +1,5 @@
 # allhands-server
-In this self-hosted version of allhands, one person in your group will be running the server node on their own machine, and the rest of the group collaborators will need to connect to that server. This page provides installation and usage instructions, as well as how to configure a router to allow this to work. 
+In this self-hosted version of the server, you will be running the server node on your own machine, and the rest of your group collaborators will need to connect to your server. This page provides installation and usage instructions, as well as how to configure a router to allow this to work. 
 
 ## Requirements
 
@@ -16,14 +16,14 @@ In this self-hosted version of allhands, one person in your group will be runnin
 
 ## How To:
 
-- Only one person in your group should run the server at a given time. If you are NOT the one running the server, use the node module: (https://www.npmjs.com/package/allhands)
+- Only one person in your group should run the server at a given time. If you are NOT the one running the server, ignore this page and just use the node module: (https://www.npmjs.com/package/allhands)
 
 - In order to allow others to connect to your server instance, your computer will need to be accessible to the public internet. The way to do this is to set up a port-forwarding rule. 
 
 ##### Port forwarding
 Follow these instructions on setting up a port forwarding rule. When you reach **part 3** of the instructions, you might need to search for specific instructions for your particular router, for example the [Bell HomeHub 3000](https://www.youtube.com/watch?v=htDOe8eyvtA).
 
-When creating the rule for an allhands-server, you'll need to _**open port 8081 (UDP & TCP).**_
+When creating the rule for a theserver, you'll need to _**open port 8081 (UDP & TCP).**_
 
 ### Run the server
 
