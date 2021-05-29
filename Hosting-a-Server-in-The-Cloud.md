@@ -1,0 +1,3 @@
+Coming soon...
+
+Instructions for running an allhands server instance as a free-tier heroku cloud app!
