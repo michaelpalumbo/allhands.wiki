@@ -1,4 +1,20 @@
-To send control data to the allhands network using a websocket client:
+## Transmit incoming OSC data as JSON to a client on your machine
+
+At present, allhands can send incoming OSC data as a JSON over its own local websocket server. To enable this select ```Yes``` when asked 'Transmit JSON data locally?'
+
+The data will look like this:
+
+```
+{
+  addressPattern: '/michael/knob/1',
+  typeTagString: 34,
+  dap: 'none', // or the secret handshake, if you have set one in your config
+  cmd: 'OSC',
+  date: 'Sat, 29 Jan 2022 01:03:08 GMT'
+}
+
+## Send control data to the allhands network using a websocket client:
+**NOTE** This is not yet ready. Coming soon...
 
 Connect to your machine's IP address (likely 'localhost'), and port 8080. 
 
