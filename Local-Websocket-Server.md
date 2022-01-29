@@ -12,6 +12,7 @@ The data will look like this:
   cmd: 'OSC',
   date: 'Sat, 29 Jan 2022 01:03:08 GMT'
 }
+```
 
 ## Send control data to the allhands network using a websocket client:
 **NOTE** This is not yet ready. Coming soon...
