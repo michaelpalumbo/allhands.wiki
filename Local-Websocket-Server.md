@@ -6,8 +6,8 @@ The JSON must match the following:
 
 ```
 {
-  addressPattern: ap,
-  typeTagString: msg,
+  "addressPattern": ap,
+  "typeTagString": msg,
 }
 ```
 Where ```ap``` is the *Address Pattern* of your OSC message. This looks like ```'/knob/1'``` and must begin with a forward slash and not end with a forward slash. 
@@ -16,8 +16,8 @@ For example:
 
 ```
 {
-  addressPattern: '/knob/1',
-  typeTagString: 34,
+  "addressPattern": '/knob/1',
+  "typeTagString": 34,
 }
 ```
 
