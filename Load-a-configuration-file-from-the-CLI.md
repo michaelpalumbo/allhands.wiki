@@ -6,7 +6,7 @@ allhands -c /path/to/config/file
 
 Your configuration file should follow this spec:
 
-```JSON
+```
 {
   "name": "yourNameNoSpaces",
   "thisNode": {
